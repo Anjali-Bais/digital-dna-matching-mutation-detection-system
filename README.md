@@ -28,5 +28,7 @@ Two models (Model 1- Single-Stranded DNA matching, Model 2- Double-Stranded DNA 
 - Simulation screenshots
 - Hardware demonstration video
 
-## My Contribution
-Contributed to circuit design, simulation, hardware testing, and project report documentation.
+## Team Members 
+- Anjali Bais
+- Diksha Mane
+- Aryan Gupta
